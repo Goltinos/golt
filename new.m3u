@@ -47,7 +47,7 @@ http://obtkgj9c.ottclub.xyz/iptv/DCC56LFVHZ6LZZ/9227/index.m3u8
 http://obtkgj9c.ottclub.xyz/iptv/DCC56LFVHZ6LZZ/6392/index.m3u8
 
 #EXTINF:-1 tvg-id="cinema-ru" group-title="КИНО И СЕРИАЛЫ", CINEMA
-http://176.118.197.101/Cinema/index.m3u8
+http://obtkgj9c.ottclub.xyz/iptv/DCC56LFVHZ6LZZ/5051/index.m3u8
 #EXTINF:-1 tvg-id="tv1000" group-title="КИНО И СЕРИАЛЫ", TV1000
 http://obtkgj9c.ottclub.xyz/iptv/DCC56LFVHZ6LZZ/9235/index.m3u8
 #EXTINF:-1 tvg-id="tv1000-action" group-title="КИНО И СЕРИАЛЫ", TV1000 ACTION
@@ -143,8 +143,6 @@ http://kinowalk.hopto.org/timetohorror_live
 http://kinowalk.hopto.org/video_prokat_live
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Мы из 90-х
 http://kinowalk.hopto.org/miiz90x_live
-#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoJam
-http://kinowalk.hopto.org/kinojam_live
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Эквилибриум
 http://kinowalk.hopto.org/equilibrium_live
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КОМЕДИИ 24/7
@@ -152,8 +150,33 @@ http://kinowalk.hopto.org/cmexye4ku_live
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoWalk
 http://kinowalk.hopto.org/kinowalk_live
 
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КАДР Боевик
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КАДР Хиты
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="МУЛЬТФИЛЬМ И АНИМЕ", КАДР Малыши
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="МУЛЬТФИЛЬМ И АНИМЕ", КАДР Аниме
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="МУЛЬТФИЛЬМ И АНИМЕ", КАДР Мульт
+https://live.antenna-tv.com/kadr-mult/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КАДР Триллер
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КАДР Комедия
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КАДР Фантастика
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", КАДР Приключения
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+
+#EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", XXX: BlueTV Family HD
+http://besttvbrd.shop:8080/nrttn0575/a0fbb4271c746177/660874
+#EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", XXX: BlueTV Public HD
+http://besttvbrd.shop:8080/nrttn0575/a0fbb4271c746177/660875
 #EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", VIP: FAMILY THERAPY
 http://whrjgybbddy.top:80/357067644/165764941/1820946.ts
+#EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", ANAL THERAPY FHD
+http://sysott7.xyz:80/NQ5F045U9VCU92A/W2fuzIsVac/1463921
 #EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", 24/7 XXX FM Therapy 1
 http://43.250.127.220:80/64:e7:d8:10:65:33/w0tytjh8fh/1991915
 #EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", 24/7 XXX FM Therapy 2
