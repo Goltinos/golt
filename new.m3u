@@ -1,4 +1,4 @@
-#EXTM3U deinterlace=1 url-tvg="https://epgx.net/epg.xml.gz" tvg-shift=0 cache=1000
+#EXTM3U deinterlace=1 url-tvg="https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/EPG_LITE.xml.gz" tvg-shift=0 cache=1000
 
 #EXTINF:-1 tvg-id="pervy" group-title="РОССИЯ SD", ПЕРВЫЙ
 #EXTVLCOPT:http-user-agent=LimeHDTV/5.0.0 (com.infolink.LimeHDTV; build:1; iOS 16.2.0) Alamofire/5.0.0
