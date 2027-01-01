@@ -1,4 +1,4 @@
-#EXTM3U deinterlace=1 url-tvg="https://epg.iptvx.one/epg.xml.gz" tvg-shift=0 cache=1000
+#EXTM3U deinterlace=1 url-tvg="https://epg.iptvx.one/epg.xml.gz" tvg-shift=0 cache=500
 
 #EXTINF:-1 tvg-id="pervy" group-title="РОССИЯ SD", ПЕРВЫЙ
 #EXTVLCOPT:http-user-agent=LimeHDTV/5.0.0 (com.infolink.LimeHDTV; build:1; iOS 16.2.0) Alamofire/5.0.0
@@ -131,6 +131,11 @@ http://obtkgj9c.ottclub.xyz/iptv/DCC56LFVHZ6LZZ/13028/index.m3u8
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", MM Боевик Classic HD
 http://obtkgj9c.ottclub.xyz/iptv/DCC56LFVHZ6LZZ/13027/index.m3u8
 
+#EXTINF:-1  tvg-id="IPTVPLAYFANTASTIKA.tv" group-title="КИНО И СЕРИАЛЫ", Iptvplay Фантастика HD
+https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3914.m3u8
+#EXTINF:-1  tvg-id="IPTVPLAYUZHASTIK.tv" group-title="КИНО И СЕРИАЛЫ", Iptvplay Ужастик HD
+https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8
+
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Cinema Time FHD
 http://kinowalk.hopto.org/cinematime_live
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Blockbusters Time FHD
@@ -149,6 +154,52 @@ http://kinowalk.hopto.org/equilibrium_live
 http://kinowalk.hopto.org/cmexye4ku_live
 #EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoWalk
 http://kinowalk.hopto.org/kinowalk_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Cinematique
+http://kinowalk.hopto.org/cinematique_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", FilmsSerialsEveryDay
+http://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoLive24
+http://kinowalk.hopto.org/kinolive24_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoMix 2
+http://kinowalk.hopto.org/yurich_kinomix_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoMix
+http://kinowalk.hopto.org/dak3767_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", KinoPro
+http://kinowalk.hopto.org/kinopro_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Kinomult
+http://kinowalk.hopto.org/kinomult_hd_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", MovieToper
+http://kinowalk.hopto.org/movietoper_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", ROMEO Video
+http://kinowalk.hopto.org/romeovideo_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", ScripachTV
+http://kinowalk.hopto.org/scripachtv_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", SeleCaoTV
+http://kinowalk.hopto.org/selecaotv_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", SeverTV
+http://kinowalk.hopto.org/severtv_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", VideoArsenal
+http://kinowalk.hopto.org/videoarsenal_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", kinolampa
+http://kinowalk.hopto.org/kinolampa_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Кладовая Фильмов
+http://kinowalk.hopto.org/skladfilm_live?target_source=live_ondemand_hls
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", ПАРАНОРМАЛЬНЫЙ АРХИВ
+http://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Фильмоскоп
+http://kinowalk.hopto.org/filmscope_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", 1st_witch
+http://kinowalk.hopto.org/witch_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", Aisman
+http://kinowalk.hopto.org/aisman_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", ФИЛЬМЫ&СЕРИАЛЫ
+http://kinowalk.hopto.org/w001f-stream_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", MetalAlex
+http://kinowalk.hopto.org/metalalex_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", RE_BOOT
+http://kinowalk.hopto.org/re_boot_live
+#EXTINF:-1  tvg-id="0000" group-title="КИНО И СЕРИАЛЫ", SmotrimVmeste
+http://kinowalk.hopto.org/frxnkl1n_live
 
 #EXTINF:-1  tvg-id="0000" group-title="ТЕСТ", VIP: FAMILY THERAPY
 http://whrjgybbddy.top:80/357067644/165764941/1820946.ts
